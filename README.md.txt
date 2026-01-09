@@ -103,7 +103,8 @@ JWT authentication
 
 Deployment (Vercel + Render)
 
-👩‍💻 Author
+## Contributors
+- Geeta Mittana (Owner)
+- NSaiDeepak02 (Collaborator)
 
-Geeta Mittana
 GitHub: https://github.com/GeetaMittana
